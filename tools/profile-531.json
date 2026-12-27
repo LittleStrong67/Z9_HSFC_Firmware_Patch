@@ -1,0 +1,588 @@
+{
+  "schema": "z9-mark3-v39-source-v1-fw531",
+  "target": "Z9 original5.31",
+  "original_module_SHA256": "4bd4b15fdf1dbd772f889f9917fe835c192169c6cd5101db16a56a0bd138cca5",
+  "original_payload_SHA256": "537d22f6c50d50221e584bb5c541fb141eb065c853e6532dcefff1041364b8ac",
+  "expected_prefix_SHA256": "99da0c421f2e7ffa3c856ddb038c4b801acba6d7375365471173d2ef05fc6f75",
+  "expected_prefix_bytes": 81880925,
+  "code_bytes": 76336,
+  "patches": {
+    "0x431f6280": {
+      "bytes": 44,
+      "original_SHA256": "fe710547c1aa14a1e211cd22ea0e07444dad6a6c90e5ad4752916d4e4c093f30",
+      "consumer": "Image-quality HSFC parent keeps original label/UI/event row, pure submenu link with no4BEC right-value widget; private C15/C30 and C60/C120 rows publish separate committed summaries"
+    },
+    "0x403addc4": {
+      "bytes": 4,
+      "original_SHA256": "cc8f1d7a1c737c9fab66cc99d3435ee773dd2e18fe2dfc76a5aaa4c4bb826803",
+      "consumer": "Complete original public constructor wrapper retained"
+    },
+    "0x403d6618": {
+      "bytes": 4,
+      "original_SHA256": "af6aad34d0bec53ebd93d7c77cafed945f3a97f169f422b49318a49852b9dae3",
+      "consumer": "FN2R stock menu lookup routes HSFC leaf 0x6C6"
+    },
+    "0x4032e57c": {
+      "bytes": 4,
+      "original_SHA256": "ae8e423c7c80207cd28b31d60bf9af5606a0f1987322cc129a2e6b5ad2713d96",
+      "consumer": "FN2R new-label resolver for C15/C30/C60/C120 rows"
+    },
+    "0x40d6e5bc": {
+      "bytes": 4,
+      "original_SHA256": "91df1849d5d374b56799e89044143a90a73e590e77c51dde315ae461a5865e4b",
+      "consumer": "After original RTOS init, create one F owner; unchanged native load then owned accepted-bank private load"
+    },
+    "0x410161bc": {
+      "bytes": 4,
+      "original_SHA256": "0b1156d13c5b20d6ef92118ee40ff70499c54bf2144aea5b8ae28e300270bbe8",
+      "consumer": "Original native worker claims one fully published menu request schema; original F-client runs on native worker stack"
+    },
+    "0x40d469c0": {
+      "bytes": 4,
+      "original_SHA256": "eaff3c0dc5ea269a137c7971dad6c3c288092fda5327213d82085c95c6e5afe8",
+      "consumer": "Z9 fine-byte thunk: supported HSFC RAW (original HSFC NORMAL) stock fallback sees fine=1 (FINE); FINE/original preserved"
+    },
+    "0x4105ed60": {
+      "bytes": 4,
+      "original_SHA256": "2c8cd4b156fb4bbff710e5b21cee8d8202675110636ff55e2985f4865c9b4443",
+      "consumer": "Z9 ImageInfo-grade thunk: supported HSFC RAW (original HSFC NORMAL) imageinfo sees grade0 (FINE); FINE/other kinds preserved"
+    },
+    "0x40d74bf4": {
+      "bytes": 4,
+      "original_SHA256": "6f427803125664db5b7e62fcbcae77ed224e0f0c201ed6a942b1fd2f63d84ebf",
+      "consumer": "Complete core invocation owner, separate224B wrapper"
+    },
+    "0x40d74d38": {
+      "bytes": 4,
+      "original_SHA256": "710a042119619bab1ad989eaa57489336da941ae7500b0708844c555db6adbbf",
+      "consumer": "Private change forces native dirty gate"
+    },
+    "0x40d74dc4": {
+      "bytes": 4,
+      "original_SHA256": "88ba4864a23fae79416b203763abb8ff3b962f3b8dddb9915f5ad75c6a85b910",
+      "consumer": "Reserve88 tail bytes only in exact F domain"
+    },
+    "0x40d74f18": {
+      "bytes": 4,
+      "original_SHA256": "34c29534062afd33834cdaeee0ffeaad22d9ea1d8123138d62347742e0887bf9",
+      "consumer": "Private tail last commit, original non-domain footer replay"
+    },
+    "0x40ead244": {
+      "bytes": 12,
+      "original_SHA256": "10fd6938047e025ae1affcc4822a58d99b81c877e3ac4a9ac861443ce714709a",
+      "consumer": "Retain E only for admitted committed RAW setting"
+    },
+    "0x40eb5898": {
+      "bytes": 4,
+      "original_SHA256": "64677dea8a8579b40558587acd31cff3a1bb8346bd13411a71c5ddbb904b9fd3",
+      "consumer": "Original JPEG compose then private native NEF"
+    },
+    "0x40ea7718": {
+      "bytes": 4,
+      "original_SHA256": "97bb03d535ff1f36cde34b0c02d132e41c9f16c59f4fef70d97b86a6ffdac9ec",
+      "consumer": "Admitted RAW-only or RAW+JPEG writer; native JPEG fallback is reported as RAW failure"
+    },
+    "0x406ca4f8": {
+      "bytes": 4,
+      "original_SHA256": "0a2ef70a7601a9cea6269032fd4883f84ee5678d5f299576bf542cd8a1855088",
+      "consumer": "Only original photo-completion event2 at RAW-only owned WRITING job is deferred until successful commit and JPEG reservation cancellation; original payload and dispatcher/guards preserved"
+    },
+    "0x4105387c": {
+      "bytes": 4,
+      "original_SHA256": "05c8d41a46a4093646e6ef956f62db7afff5d6996d07dafd6db4fd07eff9717d",
+      "consumer": "Original E free observer and generation cleanup"
+    },
+    "0x4105f564": {
+      "bytes": 4,
+      "original_SHA256": "af6aad34d0bec53ebd93d7c77cafed945f3a97f169f422b49318a49852b9dae3",
+      "consumer": "Existing C15/C30 DX native HE geometry mapping"
+    },
+    "0x41066428": {
+      "bytes": 4,
+      "original_SHA256": "ad6480d4cfd6ca8855ee29a9cfc4fa32ad8cc4ac44b44241fa99f4b8c92a4f7e",
+      "consumer": "Scoped C15/C30 RAW auxiliary8 original initializer; original fallback and all registers/NZCV preserved"
+    },
+    "0x40eb2c48": {
+      "bytes": 4,
+      "original_SHA256": "33fed37b30517aeec754863a31016ac367fb2934fe6489976294ccc3da654bbc",
+      "consumer": "RAW-only original NEF preview RC; RAW+JPEG/JPEG fine-normal unchanged"
+    },
+    "0x40e9d894": {
+      "bytes": 4,
+      "original_SHA256": "faf9871f3c26b8525fe96fc4fa171d73a7e4129038774afb8771074c6288ea76",
+      "consumer": "Original Tenc config first; committed HE-star in guarded FX/DX C15/C30 image-info contract"
+    },
+    "0x40e910b4": {
+      "bytes": 4,
+      "original_SHA256": "d3f5b01373d34bfbed840b0e4588f1cdd5e8c05f17098731a4efd08f752d25c7",
+      "consumer": "Second original Tenc initializer uses the same guarded HE-star bridge"
+    },
+    "0x41053834": {
+      "bytes": 4,
+      "original_SHA256": "a6e10cb4821e7202fbbc246578f218549ef639f1864fff72f5454eebd33fa222",
+      "consumer": "Exact E factory original HE request/pool39/FX or DX image-info scope changes to matching HE-star allocation"
+    },
+    "0x40e9d8c4": {
+      "bytes": 4,
+      "original_SHA256": "b72375d28826474ad15f4fb0f73dc6c739925c8edee0eef06e6dd622f737804e",
+      "consumer": "Native E size accounting follows selected HE-star; original non-HE request sizes unchanged"
+    },
+    "0x40f9c054": {
+      "bytes": 4,
+      "original_SHA256": "2c931a6dc4aa57760b20983949c09aa7ddac0a16b2052b1ed1e81e0a7d11a9f9",
+      "consumer": "Native E size accounting follows selected HE-star; original non-HE request sizes unchanged"
+    },
+    "0x40f9d248": {
+      "bytes": 4,
+      "original_SHA256": "daf5c0c6c36a592dcab0d77a1470ac24cbe6ec6e7adc8c0e47398f552e0b2236",
+      "consumer": "Native E size accounting follows selected HE-star; original non-HE request sizes unchanged"
+    },
+    "0x40ead130": {
+      "bytes": 4,
+      "original_SHA256": "68e74820fb5e9a4c292a0cfd1a93d3e55444158ac1e9fc16e6b5ad142c5e2856",
+      "consumer": "Packet-qualified HE-star decoder; all other GPR/NZCV preserved"
+    },
+    "0x403e74a8": {
+      "bytes": 4,
+      "original_SHA256": "99b684c4631685039135c8770064da75cdfb2366cfaba81c2f8ee80d0dd63456",
+      "consumer": "Original property getter target first; only02006401 enum3 becomes effective2 in committed RAW-bearing C30 FX HE-star, all other properties/modes/settings preserve native value"
+    },
+    "0xa028f1790": {
+      "bytes": 8,
+      "original_SHA256": "33ee1a8b446dbfcd29b06d3a59554266bec6e562aff849e5ec9bf538e751b162",
+      "consumer": "Exact original pre-duration state18F refresh: native mark/focus using effective getter, disable1s row35BE only for C30 FX HE-star and reenable on scope exit"
+    },
+    "0x40f992b0": {
+      "bytes": 4,
+      "original_SHA256": "69627a1f66d888ab099fa9f691414716509829cf7bb7373bd7ba775dd340fe89",
+      "consumer": "Bound same effective pre-duration by applied C30/FX/RAW/HE-star before complete original per-mode frame conversion; no native buffer guard or pool changes"
+    },
+    "0x41017ed0": {
+      "bytes": 4,
+      "original_SHA256": "5bb31ae6c1cccb8c9c9cb7dd2ac0930bf6a27c9c942cab2c5498986f1e684c23",
+      "consumer": "Complete original queued ID/value publication first and preserve return; original07000603 area batch in C30 HE-star RAW requests original6401 recompute after queue unlock, no derived-cache/persistent/reserve mutation"
+    },
+    "0xa02965090": {
+      "bytes": 8,
+      "original_SHA256": "5ac101ce3c5d6a3b2af54696305e2afb8e066ca4392fd50c06ee52e149140e37",
+      "consumer": "Exact native GUI record callback only; scoped private quality, original fallback, native bounded refresh"
+    },
+    "0xa02967450": {
+      "bytes": 8,
+      "original_SHA256": "46ea007aa0417b6b8036102139748f315b782ee64ea43518951f682e07563c20",
+      "consumer": "Exact native GUI record callback only; scoped private quality, original fallback, native bounded refresh"
+    },
+    "0xa029674b8": {
+      "bytes": 8,
+      "original_SHA256": "46ea007aa0417b6b8036102139748f315b782ee64ea43518951f682e07563c20",
+      "consumer": "Exact native GUI record callback only; scoped private quality, original fallback, native bounded refresh"
+    },
+    "0xa029675f0": {
+      "bytes": 8,
+      "original_SHA256": "10e77bf3218788a91a664eaee4adcb9e42ceafc23f01767f66cc4fbff02b25c5",
+      "consumer": "Exact native GUI record callback only; scoped private quality, original fallback, native bounded refresh"
+    },
+    "0xa02966c98": {
+      "bytes": 8,
+      "original_SHA256": "9fd7061abec2620e2233e29647f49423f1d0e71d56f3a6808b79c14002d3ae9a",
+      "consumer": "Exact native GUI record callback only; scoped private quality, original fallback, native bounded refresh"
+    },
+    "0xa02967b38": {
+      "bytes": 8,
+      "original_SHA256": "9fd7061abec2620e2233e29647f49423f1d0e71d56f3a6808b79c14002d3ae9a",
+      "consumer": "Exact native GUI record callback only; scoped private quality, original fallback, native bounded refresh"
+    },
+    "0xa02967ba0": {
+      "bytes": 8,
+      "original_SHA256": "9fd7061abec2620e2233e29647f49423f1d0e71d56f3a6808b79c14002d3ae9a",
+      "consumer": "Exact native GUI record callback only; scoped private quality, original fallback, native bounded refresh"
+    },
+    "0xa02ac5010": {
+      "bytes": 32,
+      "original_SHA256": "3db1a869e21e9252e00a1468de8670c592fb179520fbbe399c5684a86aff2032",
+      "consumer": "Explicit authored RX mapping"
+    },
+    "0xa02ac50e0": {
+      "bytes": 8,
+      "original_SHA256": "c51be4780447d84110bdb2673724cf29080cb0154f4d2a9d8a1350ff7269f2f2",
+      "consumer": "Original resource RO upper boundary"
+    },
+    "0x401680e8": {
+      "bytes": 8,
+      "original_SHA256": "018e1d476ae36910b5415f0d87430aa324d9baea2c59cd125cc8123cad02d5f7",
+      "consumer": "Startup-zeroed D frame plus bounded D+C00 settings/E UI; native extra guard page included, TTBR0 unchanged"
+    },
+    "0x40867750": {
+      "bytes": 4,
+      "original_SHA256": "c94e77d3ded4679b9f345e08a3f2e35322fabf473ba8312835d7b58f562ad97b",
+      "consumer": "Z8 HN10 port: NEF-aware DCF remaining-count plan; stock EXPAND receives a stack copy, global plan untouched"
+    },
+    "0x408731cc": {
+      "bytes": 4,
+      "original_SHA256": "d222093ced519ac5b0e817017b198cd85fec89796de5d5e7fc6582ebb33307b7",
+      "consumer": "Z8 HN11: DCF subscription item hook"
+    },
+    "0x408716f0": {
+      "bytes": 4,
+      "original_SHA256": "ae42c4c3c87285ba6a96994d761a2146ed21955e5d9b203b82f0807c813d0b0d",
+      "consumer": "Z8 HN11: DCF subscription 9-id table low address"
+    },
+    "0x40871700": {
+      "bytes": 4,
+      "original_SHA256": "2ee4e320a672004a7b6fdd596120c7c1f9bfc94684e1bf9a4d175b82dcd380d6",
+      "consumer": "Z8 HN11: DCF subscription 9-id table high address"
+    },
+    "0x40871734": {
+      "bytes": 4,
+      "original_SHA256": "f313533d7bf29f209b915092112106fc2587ed8bf7336a7cb042754e3c63c6cb",
+      "consumer": "Z8 HN11: DCF subscription count 5 -> 9"
+    },
+    "0xa028d29c0": {
+      "bytes": 8,
+      "original_SHA256": "ac4a62c64e53d624c64da2251b1da6a1f1b672c6d3427cb9487cbefd9a67cb57",
+      "consumer": "Sound rows: five originals byte-identical plus Load WAV from card"
+    },
+    "0xa028d29c8": {
+      "bytes": 8,
+      "original_SHA256": "1aa6d014b85dac3c079dc52b9ac4d49990a661bd35aeb9783d689d0c8c7c9fe0",
+      "consumer": "26 original-compatible event bindings; 20 displayed files"
+    },
+    "0xa028d29d0": {
+      "bytes": 2,
+      "original_SHA256": "2921a11f25dadaa24aa79a548e4e81508c2e5e56af2d833d65e2bcce448ce2f5",
+      "consumer": "Initial six sound rows; scanned filenames published by native task"
+    },
+    "0xa028d29d8": {
+      "bytes": 2,
+      "original_SHA256": "f5e0da8d7a9a79e7141b9e674d0d70eefd2f5416fda74ef18c8665bfc3812a54",
+      "consumer": "Bound native scrolling list rectangle"
+    },
+    "0xa028d29e0": {
+      "bytes": 2,
+      "original_SHA256": "f5e0da8d7a9a79e7141b9e674d0d70eefd2f5416fda74ef18c8665bfc3812a54",
+      "consumer": "Bound native scrolling list rectangle"
+    },
+    "0x403e9664": {
+      "bytes": 4,
+      "original_SHA256": "266ccada80c62c4566b0086932c8209c7dea17c708a542af058211a59c1b2faf",
+      "consumer": "Extended label classifier; original entries unchanged"
+    },
+    "0x403e9668": {
+      "bytes": 4,
+      "original_SHA256": "c5fb4f118eba2ec3307bf239edadb2cb8ecec8d95ffe893d0ed576045bcbbce9",
+      "consumer": "Extended label classifier; original entries unchanged"
+    },
+    "0x403e966c": {
+      "bytes": 4,
+      "original_SHA256": "34557b79ade580121527e5688512187fe8cae2c2741e39b7a5db19e034196fa2",
+      "consumer": "Extended label classifier; original entries unchanged"
+    },
+    "0x403e9670": {
+      "bytes": 4,
+      "original_SHA256": "032912bb9895514ec0e97b1892a120f5ee4877ab2d606fc068ed786c891611f1",
+      "consumer": "Extended label classifier; original entries unchanged"
+    },
+    "0x40e355fc": {
+      "bytes": 4,
+      "original_SHA256": "f21c4859f334c7275ad8254b63d776511326f1f740e38e60984761f5aaa40cc1",
+      "consumer": "Integrated mark2 v13 api; displaced original instruction replayed"
+    },
+    "0x40d25dd0": {
+      "bytes": 4,
+      "original_SHA256": "588975373386a7f9991d3ec763307ba1f282d55ce57b06d82612848d6475266a",
+      "consumer": "Integrated mark2 v13 pcm; displaced original instruction replayed"
+    },
+    "0x40f9f758": {
+      "bytes": 4,
+      "original_SHA256": "015786eea4edfbe22a078e33ffcc9ef4da194118d87f375664a4230cf5b129b9",
+      "consumer": "Integrated mark2 v13 flags; displaced original instruction replayed"
+    },
+    "0x40f9ff2c": {
+      "bytes": 4,
+      "original_SHA256": "0ca758c5dfdf24442c1150301c7132309fa4ff0cfa1bb29a1b5a862a62b228cc",
+      "consumer": "Integrated mark2 v13 terminal; displaced original instruction replayed"
+    },
+    "0x40f9fdf0": {
+      "bytes": 4,
+      "original_SHA256": "a8cf9de02ae64a4744b2d75d64cf74b82e78c190ffe9051d17ea35adac2f5475",
+      "consumer": "Integrated mark2 v13 fast_timer; displaced original instruction replayed"
+    },
+    "0x40fa0130": {
+      "bytes": 4,
+      "original_SHA256": "04c7260347be3020f57edc5ebfc7e9a52757c67835b6da6772a1d5b3d6fa02b8",
+      "consumer": "Integrated mark2 v13 composite; displaced original instruction replayed"
+    },
+    "0x40fa0198": {
+      "bytes": 4,
+      "original_SHA256": "0eb6c23d1b7f156e126b1fd180e00e87f313433a910bd5bb73d781956e510bc1",
+      "consumer": "Integrated mark2 v13 cxx_stop; displaced original instruction replayed"
+    },
+    "0x40e395b0": {
+      "bytes": 4,
+      "original_SHA256": "a93af30ebe143808e29aa12a4c5abfd7c2d31eef1392bc0a4fc81a5683245e73",
+      "consumer": "Integrated mark2 v13 notice_sync_end; displaced original instruction replayed"
+    },
+    "0x40e39728": {
+      "bytes": 4,
+      "original_SHA256": "a93af30ebe143808e29aa12a4c5abfd7c2d31eef1392bc0a4fc81a5683245e73",
+      "consumer": "Integrated mark2 v13 notice_async_end; displaced original instruction replayed"
+    },
+    "0x431c1ff8": {
+      "bytes": 8,
+      "original_SHA256": "f865cc17f5b2781add47fabeba725e0f77c023e73974b444e89493a916f44474",
+      "consumer": "Native sound selection preserves five original choices and CUSTOM_SOUND picker"
+    },
+    "0x431c2018": {
+      "bytes": 8,
+      "original_SHA256": "f865cc17f5b2781add47fabeba725e0f77c023e73974b444e89493a916f44474",
+      "consumer": "Native sound selection preserves five original choices and CUSTOM_SOUND picker"
+    },
+    "0x431c20b8": {
+      "bytes": 8,
+      "original_SHA256": "f865cc17f5b2781add47fabeba725e0f77c023e73974b444e89493a916f44474",
+      "consumer": "Native sound selection preserves five original choices and CUSTOM_SOUND picker"
+    },
+    "0xa028f42a8": {
+      "bytes": 8,
+      "original_SHA256": "d7dd6fbf9d87aa3b62481185e5b9bbeb264ed54ff65a1724bf3b9b654bfa4f38",
+      "consumer": "P589 parent page entry restores confirmed custom sound and filename model before original405A54B4 values"
+    },
+    "0xa028f42d8": {
+      "bytes": 8,
+      "original_SHA256": "0c7cb44577a373f1374b4fe9ba6883ae6a1fc4d369ce4bf50763931a4a21075e",
+      "consumer": "Native sound refresh followed by selected custom filename"
+    },
+    "0x405a5584": {
+      "bytes": 4,
+      "original_SHA256": "dd2710420e667c7fbcbf4d541563d400596920978fc3b0b0bc69f5923b524fba",
+      "consumer": "Only outer sound Type label CUS; native enum preserved"
+    },
+    "0x408677f8": {
+      "bytes": 4,
+      "original_SHA256": "c94e77d3ded4679b9f345e08a3f2e35322fabf473ba8312835d7b58f562ad97b",
+      "consumer": "Z8 HN10 port: NEF-aware DCF remaining-count plan; stock EXPAND receives a stack copy, global plan untouched"
+    },
+    "0x40873274": {
+      "bytes": 4,
+      "original_SHA256": "d222093ced519ac5b0e817017b198cd85fec89796de5d5e7fc6582ebb33307b7",
+      "consumer": "Z8 HN11: DCF subscription item hook"
+    },
+    "0x40871798": {
+      "bytes": 4,
+      "original_SHA256": "ae42c4c3c87285ba6a96994d761a2146ed21955e5d9b203b82f0807c813d0b0d",
+      "consumer": "Z8 HN11: DCF subscription 9-id table low address"
+    },
+    "0x408717a8": {
+      "bytes": 4,
+      "original_SHA256": "2ee4e320a672004a7b6fdd596120c7c1f9bfc94684e1bf9a4d175b82dcd380d6",
+      "consumer": "Z8 HN11: DCF subscription 9-id table high address"
+    },
+    "0x408717dc": {
+      "bytes": 4,
+      "original_SHA256": "f313533d7bf29f209b915092112106fc2587ed8bf7336a7cb042754e3c63c6cb",
+      "consumer": "Z8 HN11: DCF subscription count 5 -> 9"
+    },
+    "0xa029676c0": {
+      "bytes": 8,
+      "original_SHA256": "88343bea15b1b69de23e957b7f3c057ea94b4c315c8ef048306fe7cbb0c17e7e",
+      "consumer": "C120 GUI size/raw-size record callback"
+    },
+    "0xa02967790": {
+      "bytes": 8,
+      "original_SHA256": "9d72d970e06ba925d5a89dfc05a07315255505dfc1df9315998eeea8f1727499",
+      "consumer": "C120 GUI size/raw-size record callback"
+    },
+    "0x4079e9cc": {
+      "bytes": 4,
+      "original_SHA256": "0bc14707f5e1aaa6d7aea93ea5a7d3461444bae02f7c003cec503f863d2e4723",
+      "consumer": "C120 playback main/NEF size getter"
+    },
+    "0x4079eb88": {
+      "bytes": 4,
+      "original_SHA256": "71a6202b4dc811d7cc5e0abdedeebd79b908a31ac7a56f639263a4f7ccd769d0",
+      "consumer": "C120 playback main/NEF size getter"
+    },
+    "0x42790492": {
+      "bytes": 26,
+      "original_SHA256": "a175206503941dff5d17aa45f3fa67e667c034550dda5558a25c3242244abbe8",
+      "consumer": "Debug-only Shutter sound title/parent row label"
+    },
+    "0x431f68a0": {
+      "bytes": 4,
+      "original_SHA256": "b58b0dfaf09d7f648e89016fbe0a0eb2ef75e9434eb1dc7c387069b1115f1634",
+      "consumer": "Stock HSFC RAW (original HSFC NORMAL) row label -> existing RAW label0x307"
+    },
+    "0x405daa38": {
+      "bytes": 4,
+      "original_SHA256": "c22b9f2692dfb2083a6bf234099910362a228b9cc402f3097ad91e55bf98a2c3",
+      "consumer": "Stock HSFC RAW (original HSFC NORMAL) parent summary -> RAW right-value label0xd38"
+    },
+    "0xa02967520": {
+      "bytes": 8,
+      "original_SHA256": "46c0c02cc0320f85297b630827af981602f86f914c8093bd0546e0acfcddcd4e",
+      "consumer": "Record 114 OGRADE ordinary JPEG grade: original 0x406a5bd8, then requeue 113 and C120 118/120"
+    },
+    "0x40f9a254": {
+      "bytes": 4,
+      "original_SHA256": "747c687fc4b231c88e53a292f2cd039592312d2678a58c0d1ec5a64ce49927d9",
+      "consumer": "Z9 1s HE*: stock READY_MARGIN call site -> Z9_precapture_ready_margin (off: stock call unchanged)"
+    },
+    "0x40f9c754": {
+      "bytes": 4,
+      "original_SHA256": "67d957267b06d116296ca290e0593f68fcdc4167ee1204a9df5bd97ce02b63df",
+      "consumer": "Original buffer publication unchanged first; enqueue GUI24 when native adjusted availability changes"
+    },
+    "0x44cd2180": {
+      "bytes": 4,
+      "original_SHA256": "b58b0dfaf09d7f648e89016fbe0a0eb2ef75e9434eb1dc7c387069b1115f1634",
+      "consumer": "i-menu current/title full NORMAL label -> RAW label0x307 (data only)"
+    },
+    "0x44ccbf80": {
+      "bytes": 4,
+      "original_SHA256": "db882974c47e8efd100cf7732d96918f23111e5e5aa6daf7875facb49d6973a4",
+      "consumer": "i-menu main-grid short NORM 0x5b9 -> short RAW icon0x5bd (data only)"
+    },
+    "0x44cd2220": {
+      "bytes": 4,
+      "original_SHA256": "db882974c47e8efd100cf7732d96918f23111e5e5aa6daf7875facb49d6973a4",
+      "consumer": "i-menu option-page short NORM row 0x5b9 -> short RAW icon0x5bd (data only)"
+    },
+    "0xa028c2e80": {
+      "bytes": 8,
+      "original_SHA256": "576142d9e4b5c300b370d6f0fcbd46ad99a5923608eb4ba9e7fef7e1443ed303",
+      "consumer": "FN2R release rows 3->4 (CH/CL/S/HSFC)"
+    },
+    "0xa028c2e88": {
+      "bytes": 8,
+      "original_SHA256": "9bd2c8ad69ef2de0d80418a183cd99eaaab005c5de64b999adff61838825990a",
+      "consumer": "FN2R release event pointers 4 rows"
+    },
+    "0xa028c2e90": {
+      "bytes": 2,
+      "original_SHA256": "9b4fb24edd6d1d8830e272398263cdbf026b97392cc35387b991dc0248a628f9",
+      "consumer": "FN2R release row count 3->4"
+    },
+    "0xa028f2258": {
+      "bytes": 8,
+      "original_SHA256": "8e04b855ab37a5c19a71974a7f5507560fa15617870c582e66d08e0265e38e4b",
+      "consumer": "FN2R release page refresh callback"
+    },
+    "0x41019238": {
+      "bytes": 4,
+      "original_SHA256": "27c12c6544eba19ad9b36abaf4b3398b24a1986fb981ef8a883b1d8299837737",
+      "consumer": "FN2R getter trampoline: release target overlay"
+    },
+    "0x40ed81bc": {
+      "bytes": 4,
+      "original_SHA256": "1d29aad6de001cac9bf78d05b5c87f8c493b5714dbb9eba30f847c39ca34d122",
+      "consumer": "FN2R normal CH2 Quick compare: C15/C30/C60/C120"
+    },
+    "0x40ed81f4": {
+      "bytes": 4,
+      "original_SHA256": "68e0cc6b7a04abbe910c06537e539faa89e89414d655b6b95ddd4128632f902b",
+      "consumer": "FN2R hold CH2 Quick compare: C15/C30/C60/C120"
+    },
+    "0x410dc73c": {
+      "bytes": 4,
+      "original_SHA256": "8cc22ea580e3ded6b65d7495b2bea8dde41011cfb7930501406a0d44df163ce1",
+      "consumer": "FN2R save current: append private recall mask field"
+    },
+    "0x410dc768": {
+      "bytes": 4,
+      "original_SHA256": "8e6eea51abcc477cbdcc0833db4c29f0471197cf5be350411f23e734a5c6e975",
+      "consumer": "FN2R save notify: include private recall mask field"
+    },
+    "0xa028c2ed8": {
+      "bytes": 8,
+      "original_SHA256": "106c7c8a65eeae58190e92cf944210b5525b447c13b4cd1f70b9017cf0ad9e6d",
+      "consumer": "FN2R speed child 236 submit -> fn2r_ch_submit"
+    },
+    "0xa028c2f28": {
+      "bytes": 8,
+      "original_SHA256": "ef0ead2ac48b1183e0fe90c6f925c070dccd255a6ae86edfa1c52379145253c8",
+      "consumer": "FN2R speed child 237 submit -> fn2r_cl_submit"
+    },
+    "0xa028f1fd8": {
+      "bytes": 8,
+      "original_SHA256": "1d2173f53e4d840a80b0edf9e4dcf86c2db94cca19221f428d7258a3870714e9",
+      "consumer": "FN2R parent release-mode summary refresh"
+    },
+    "0xa028f1ff8": {
+      "bytes": 8,
+      "original_SHA256": "7ef79986474cddf6b17accd7b966123376649746dcbebedf7fe32636359ee8f7",
+      "consumer": "FN2R parent release-mode summary values"
+    }
+  },
+  "versions": {
+    "5.31": {
+      "MAIN_SHA256": "fbcb74a090f119ec0f41c3a904977bddfb8b1d1209c86923d92604f591c43d2c",
+      "package_SHA256": "fd57b5a520a418fe41f6d3aa21dca38aa2177667844d76eeac035fac70b25aa1",
+      "prefix_SHA256": "99da0c421f2e7ffa3c856ddb038c4b801acba6d7375365471173d2ef05fc6f75",
+      "prefix_bytes": 81880925
+    }
+  },
+  "sources": {
+    "features/__init__.py": "4360a50ae35c80a2e6eb1ee029bc5b127dc9f065d229da34cdd9b4aa560a2805",
+    "features/hsfc_stock_label.py": "54898e8fef7d7868c4d21a1b7feb470f8d03a4fa6cb95fa666e751ce0332bdbe",
+    "firmware/gui/native_dcf_plan.c": "6fd1052f0f206f58a5847e6575438c57b6e09a1af83ba6d75818d1ad4d91b8dc",
+    "firmware/gui/native_dcf_plan.h": "6d4cbd6784d5dc32c9dc0668b9e17c584bba8299fd1b16a6065bbdd4a444fe86",
+    "firmware/gui/native_gui.h": "46209b8c079f130de082f4d3da889ae0679f269e2041ed117f26f81a2005d39a",
+    "firmware/gui/native_hud_publish.c": "48103619a864ea68882481f595d88993e31fb5ba8e4b5440dbdc59c42e42c782",
+    "firmware/gui/native_hud_publish.h": "5b46038f36b583437a44b4943361cda3967f32877c98f1bac966f5a8ba3ea017",
+    "firmware/gui/native_hud_quality.c": "49db4d624384e6f60bfc8edf4809ea5597ce61384ab24b4301a6428bf59e93f6",
+    "firmware/gui/native_hud_quality.h": "e7435c802eed938360e753c8567a64876e5398759a3e6530aab4f4e89ef67010",
+    "firmware/live_setting/native_live_settings.h": "1c0a2b8c50b7035f9fdb594508beb48592eed4ac6b973bb6345b1dbdc042c63c",
+    "firmware/live_setting/native_live_settings_stock.c": "88ad060a054162fdcab8c2218b180c9745e02ca89559f6e0339cc2b92ea52e56",
+    "firmware/sys/native_runtime_layout.h": "f7f6c824f4c2a76bd4e2aa7ed11af4977e0940b8ef79ac5693e0a1c1e740e464",
+    "firmware/sys/z9_target_vas.h": "dc95f1fec577fc28bc19cced3ce3867cbeba9d8e8c753016842380d73c61d916",
+    "features/gui_display.py": "7779d51eca194d86a42017b768e4cf99852a04acc92416a82eb6607b7d59e02c",
+    "firmware/gui/native_hud_remaining.c": "26a6c526f23a0a7b95c62725d6f712cda657e20bd26492b20b1bc6a45547f2c7",
+    "firmware/gui/native_hud_remaining.h": "1a79d940ae81ec4b14ae8cfa94ef799f44d41c426961d47ad19ce49c8ddcc679",
+    "firmware/gui/native_buffer_publish.c": "94eb970d95001d0d270a0f7f41e4f27ee4a65b55e582d8ebf5945add0b43a176",
+    "firmware/debug_menu/native_debug_menu.c": "fd03d0939984c90e433ccc3c0ef1f42c67fbf5d859cb56ffadbe490b9607f437",
+    "firmware/debug_menu/z9_debug.c": "c336afffc45d57d7b96fe35253ce49f19699d9dedb7b51e2b4d5987b07ddb417",
+    "firmware/debug_menu/z9_debug.h": "9e2ab7ac436c81c20760c5797862fc767c12225c5d0a69cd3db0ca3d40de8c58",
+    "firmware/fn2call/fn2r_recall.c": "990dd60ce1f7eb7ace1ccc84f41d5994858a20cf1863dfa1a52e4d86976dfae6",
+    "firmware/fn2call/fn2r_recall.h": "8c230a9fe607d6fac8120e9e72c71c0e1b0f941dbe19ae29e9e51c83a9adf0f9",
+    "firmware/fn2call/fn2r_hooks.S": "072f8ca3c64fefeddb835b63288b72e3dab6c46a317ebca8ba582934e37f15ce",
+    "firmware/fn2call/fn2r_labels.S": "20e7e61c7cf51b7655306abbf488846ab9e83ef98e8fb9e49601e33699635329",
+    "features/fn2r_recall.py": "f3916ecce914d690ff1bb51589c9d3d060a38e7b59ec43047a3f37e23209fc45",
+    "firmware/fn2call/fn2r_quick_values.h": "03b3317418fe23970b0111543689b08878d69c83b9ff4302641fd3f31b350bde",
+    "firmware/hsfc/native_auxiliary_gate.c": "e483a034d64d4a2b80cc758c251db5dfdd687f4079a0b6e2f938f665da58fe9d",
+    "firmware/hsfc/native_auxiliary_gate.h": "41a0da664d7419ad617605b3e1f3d942b3e40923c0ab7e66db9e5cb53c545ba1",
+    "firmware/hsfc/native_frame_grade.c": "2b45ea03503e76254e2debbaa73b4d7260e5cd3fabf04b1fe755700986a7e0a4",
+    "firmware/hsfc/native_frame_grade.h": "11d9bc3177a118c944a538cbfff6133e0f6f05767335f261a5a26faa6c54cf5c",
+    "firmware/hsfc/native_precapture_limit.c": "b66cb58113259da05b35be4ee770693047ae7fa60497b0548af03c7a1488f937",
+    "firmware/hsfc/native_precapture_limit.h": "18fd5a168b31d5bfa648c2611a31c94e7d68ef2585f982345bea34e5fad07951",
+    "firmware/hsfc/native_preview_policy.c": "6757c53ab3038031fcd6a76a19f079d0336cd38870c2496a2ee0bbf088506d13",
+    "firmware/hsfc/native_preview_policy.h": "ed4488e0b8ad93a1820d70159278f5a13e3af4cb2fa4ca0a40f02f9d9fc54a48",
+    "firmware/hsfc/native_virtual_nrmap.c": "4683a7ea41a6f0a699304fe11d0e0cf83e3ec92895b5cebf11c40c5ab314a8d4",
+    "firmware/hsfc/native_virtual_nrmap.h": "8860bb1b0e643567e7e0578b67e3dd130ab0100adeb73f897710e485c8ce3963",
+    "firmware/sys/z9_build_features.h": "a51312b381a3208e6a90a7a7ce8e0564f6896ba45f51335b793b7f199444ec38",
+    "firmware/sys/z9_definitions.h": "a047fceac0bbe707cf2db2d795360d3ad21d1510b8e560dfb27199c14dbb238a",
+    "firmware/hsfc/native_auxiliary_gate.S": "0f0e4a715b757b763b1661289fecf6c9ee1b7df46af1726b96241cc352fc5937",
+    "features/debug_menu.py": "e8b7c44895f6553441f4ce16d56dc2c06efcf8c79f06cf01b1365fb6bda82fab",
+    "firmware/hsfc/hsfc_geometry_mode.c": "ab5a1af312a089e9c0aa8c5f4618cd7776109d31b3b5998ed864709343ce3560",
+    "firmware/hsfc/hsfc_geometry_mode.h": "756c3eaba73288bfdc83390960ac58b2abbf29eaf4e231d9cf7246a655228f8b",
+    "firmware/core/native_burst_reference.h": "fe0838a10c68656d96c97e9d7980834ecf1b0f2df411722318e8bb9634811917",
+    "firmware/core/native_c120_constants.h": "048493fd07a4670ec466c771e516efb14c7f344df55a43d2ce19378fb8055353",
+    "firmware/core/native_c120_nef.c": "1fa3bfd8d51e5e350088629701b543aefcc4cee7a45857309107ac0d71774347",
+    "firmware/core/native_c120_nef.h": "de085c16e2004b6a984c90dfbcc8dd00c350eda9fd0877625b349901fa06e73e",
+    "firmware/core/native_codec_geometry.h": "968b6d8e410b5f02afbe74b81318f04a210fb4a6a87c9eebe3d570997c1b25ed",
+    "firmware/core/native_codec_live.c": "b86b59c78fa5b03efded2d2f1af599ae0190d183f567196bb7b7fca2f996cd98",
+    "firmware/core/native_he_backend.c": "22bd0d8562d7093c8449a8a6cdfa8c147996baf406be724a4997808056880a03",
+    "firmware/core/native_he_backend_common.h": "b609aca18452f97ab3c264fe68e2d25b3bfc7f87a1a12c97731c792c855472c9",
+    "firmware/core/native_he_backend_resource.c": "6f2789528ae19d96afbe9b83caa266ac399caafc9e3165c7b56d924bc6440ec2",
+    "firmware/core/native_he_backend_write.c": "6b75f181e476531ba65b7270082b9777bcb8444fe2bbed470ff167d97a7842c5",
+    "firmware/core/stock_nef_job.c": "77d1abd261b4ba2e346fe1c5052c41ea276e8ebc9912ec07ee101c329369176c",
+    "firmware/core/stock_nef_job.h": "48322a9b8f1a2e7ed72841de802667646e4604288037c804a3038be855dd6c11",
+    "firmware/live_setting/hsfc_settings_record.h": "bddac86ab60240bb18f47bc601931de8fa0e916024f548568568220951373fe0",
+    "firmware/live_setting/native_hsfc_policy.c": "ae7074c15264cb0d2c029f4f4b0d08853210cd11173d4129f5cce18893633213",
+    "firmware/live_setting/native_hsfc_policy.h": "289887a811d1c50433fe4a58b5bc8b518652aa2479a28a3ce2addd00356e077e",
+    "firmware/gui/native_c120_live_view.c": "4f8c280244d240e80b8b37750aa6b18af1811fcb411180a9acea2d5ffbf1af4b",
+    "firmware/gui/native_c120_live_view.h": "2f499a2314fa288d5c6b932289f31e6e8575535013b05d0d6d2161e6379cd975",
+    "firmware/fn2call/fn2r_menu_lookup.S": "0f3a74f55d1ef8c6c8716d17a02dad6eb423152a99954f7d3cce46d1f46cb73f",
+    "features/hsfc_sound_test.py": "90ba4639ecb9e537f418749fa87a91294931672c07721a8737f76988aa6ab341",
+    "firmware/fn2call/hsfc_sound_test.c": "edb65303a4d6f3a58cdee8cf0c637122aea196307211873b3c5d4cd91933155e"
+  }
+}

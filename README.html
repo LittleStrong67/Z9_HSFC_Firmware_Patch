@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Z9 HSFC Firmware Patch 0.7.1</title><style>
+:root { --fg:#1f2328; --muted:#57606a; --accent:#14532d; --line:#d0d7de; --soft:#f6f8fa; }
+* { box-sizing: border-box; }
+body { margin:0; background:#eef1f4; color:var(--fg); font-family: "Microsoft YaHei UI","Microsoft YaHei","Noto Sans CJK SC","PingFang SC",Arial,sans-serif; line-height:1.65; font-size:15px; }
+main { max-width: 960px; margin: 28px auto; background:#fff; padding: 38px 48px 52px; box-shadow:0 2px 18px rgba(0,0,0,.08); border-radius:6px; }
+h1 { font-size:30px; margin:0 0 10px; padding-bottom:12px; border-bottom:3px solid var(--accent); color:#112d1c; }
+h2 { font-size:21px; margin:30px 0 12px; padding-left:10px; border-left:5px solid var(--accent); color:#12351f; }
+h3 { font-size:17px; margin:22px 0 8px; color:#18472b; }
+p { margin:9px 0; }
+a { color:#0969da; text-decoration:none; } a:hover { text-decoration:underline; }
+code { font-family: Consolas,"Cascadia Mono","DejaVu Sans Mono",monospace; background:var(--soft); padding:1px 5px; border-radius:4px; font-size:0.93em; }
+pre { background:#0f172a; color:#e6edf3; padding:14px 16px; border-radius:7px; overflow-x:auto; line-height:1.5; margin:12px 0; }
+pre code { background:transparent; color:inherit; padding:0; font-size:0.92em; }
+table { width:100%; border-collapse:collapse; margin:12px 0 16px; font-size:0.92em; }
+th,td { border:1px solid var(--line); padding:7px 9px; vertical-align:top; text-align:left; word-break:break-word; }
+th { background:#eef5ef; color:#12351f; font-weight:600; }
+tr:nth-child(even) td { background:#fbfcfd; }
+blockquote { margin:12px 0; padding:9px 14px; background:#f0f7f2; border-left:4px solid #3c8c5b; color:#234; }
+ul,ol { margin:8px 0; padding-left:26px; } li { margin:5px 0; }
+hr { border:0; border-top:1px solid var(--line); margin:24px 0; }
+@media (max-width:700px) { main { margin:0; padding:20px 16px 34px; border-radius:0; } body { font-size:14px; } h1 { font-size:24px; } h2 { font-size:19px; } table { font-size:0.86em; } th,td { padding:5px 6px; } }
+@page { size: A4; margin: 15mm 13mm 15mm 13mm; }
+@media print {
+  body { background:#fff; font-size:10.2pt; line-height:1.5; }
+  main { max-width:none; margin:0; padding:0; box-shadow:none; border-radius:0; }
+  h1 { font-size:21pt; } h2 { font-size:15pt; margin-top:18pt; } h3 { font-size:12.5pt; }
+  pre { white-space:pre-wrap; word-break:break-word; font-size:8.5pt; padding:9pt 11pt; }
+  table { font-size:8.8pt; } th,td { padding:4pt 5pt; }
+  tr, pre, blockquote { page-break-inside:avoid; }
+  h1,h2,h3 { page-break-after:avoid; }
+  a { color:#0b5cad; }
+}
+main::before { content:"Z9 HSFC Firmware Patch · 0.7.1"; display:block; float:right; font-size:11px; color:#667; letter-spacing:.4px; margin-top:6px; }
+</style></head><body><main><h1>Z9 HSFC Firmware Patch</h1>
+<p><strong>版本 0.7.1</strong> · <strong>目标固件：Nikon Z9 5.31 / 5.32</strong> · <strong>2026-12-27</strong></p>
+<blockquote>可读版本（无需 Markdown 编辑器）：<a href="README.html">README.html</a></blockquote>
+<p>实验性 Z9 固件补丁，基于 s3lemming 的 z9-mark3-raw 修改。本补丁继承了 C15/C30 与 f2-recall，并调整、裁剪了部分功能。部分代码来自 XinmiaoZhao 的 NikonFirmwarePatch（GPL-3.0-only）；参考 novaglow577-arch 的 nikon-z9-0532；测试使用 WonderLantern 的 z9-qemu。</p>
+<p>本项目与尼康无关，仅用于个人研究与上机试用。<strong>刷机有变砖风险</strong>，请先备份并自行承担风险；完整条款见 <a href="LICENSE">LICENSE</a>、<a href="NOTICE">NOTICE</a>。</p>
+<p><strong>成熟度：仅个人上机刷机，试用通过，未作广泛验证。</strong></p>
+<h2>支持范围</h2>
+<table><thead><tr><th>项目</th><th>说明</th></tr></thead><tbody><tr><td>固件版本</td><td>Nikon Z9 5.31 / 5.32；必须使用同版本的 factory 与 patch，不能跨版本混刷。</td></tr><tr><td>HSFC 模式</td><td>C15 / C30 / C60 / C120，支持 RAW 拍摄。</td></tr><tr><td>图像品质</td><td>RAW ONLY / JPEG FINE。</td></tr><tr><td>RAW 格式</td><td>HE* / HE / 无损压缩（无损压缩按 HE* 处理）。</td></tr><tr><td>原生菜单</td><td>用“画质品质HSFC”选择 FINE/RAW，并在“RAW录制”中选择 RAW 格式。</td></tr><tr><td>图像区域</td><td>C60 固定 DX，C120 固定 FX；C15/C30 按拍摄画幅选择 FX/DX。</td></tr><tr><td>双卡备份</td><td>支持 RAW+RAW、RAW+JPG；连拍张数少于单卡。</td></tr><tr><td>预拍摄</td><td>支持 RAW 预拍摄，快门释放前时长与原厂规格一致。</td></tr><tr><td>C120文件格式</td><td>支持 HE/HE* RAW，Small size 用于预览/放大；输出固定为 S（4128×2752），L/M 置灰；预拍摄 NEF 的机内“润饰 › NEF (RAW) 处理”暂不可用（与 Z8 预拍 NEF 同一已知限制，详见注意事项）。</td></tr><tr><td>fn 按钮</td><td>通过 fn 按钮重新调用拍摄功能；释放模式增加 HSFC，可与其他模式切换；HSFC 模式内无法切换。</td></tr></tbody></table>
+<p>未包含：z9-mark3-raw 自定义声音菜单 / WAV 导入。</p>
+<h3>注意事项</h3>
+<ul><li><strong>HSFC 拍摄或存储完成前，不要修改拍摄设置。</strong> 快门释放结束不代表保存完成；请等待写入/存储指示结束后，再切换品质、格式、画幅、拍照/视频、释放模式或 HSFC 模式。</li><li><strong>双卡备份</strong>：双卡性能尚未完整验证。</li><li><strong>C60/C120 仍属实验性功能，尚未完整验证</strong>，请自行测试拍摄、双卡、预拍摄和连拍表现。</li><li><strong>预拍摄 NEF 暂不支持在相机内“润饰 › NEF (RAW) 处理”中单张处理</strong>；与 Z8 预拍 NEF 为同一已知限制，见<a href="https://github.com/XinmiaoZhao/NikonFirmwarePatch/issues/27">上游 #27</a>。旧版预拍文件请在电脑上处理。</li><li><strong><code>tools/prebuilt/</code> 内是构建用预编译增量资源，不是相机固件，不能刷入相机。</strong></li><li><strong>C120 该档输出固定为 S（4128×2752），L/M 置灰</strong>；切回普通 NEF 时仍使用先前选定的尺寸。</li><li><strong>预拍摄可拍张数显示可能不准确</strong>，不应作为准确依据。</li><li>长时间高强度拍摄可能发热、掉帧、写入变慢或写卡失败，请注意温度、卡速与剩余空间。</li><li><strong>通过 fn 按钮可让 HSFC 与其他释放模式快速切换；该用法未经充分测试，机内如何处理未知，可能引起图像错误，请谨慎操作。</strong></li></ul>
+<h2>Windows 工具</h2>
+<p>Windows Portable 包内含图形界面、prebuilt 资源及自带 Python/numpy，无需安装 Python。</p>
+<ol><li>解压后双击 <code>启动打包工具.bat</code></li><li>选择 5.31 或 5.32，并选择自己的原厂 BIN</li><li>选择新的输出目录，点击开始打包</li></ol>
+<p>Windows 工具生成 normal 输出，哈希与上表一致。本仓库同时包含 <code>build_tool.pyw</code> 与 prebuilt 资源。</p>
+<h2>升级与刷写</h2>
+<p>支持 Nikon Z9 5.31（原厂 <code>Z_9_0531.bin</code>）与 5.32（原厂 <code>Z_9_0532.bin</code>）。</p>
+<p>建议先刷对应版本的原厂 factory BIN，让相机正常启动后，再刷 patch。</p>
+<p>刷机前请备份存储卡和重要设置，并核对原厂 BIN 的 SHA-256。</p>
+<h3>原厂 BIN 下载</h3>
+<ul><li><strong>5.31</strong>：<a href="https://www.touslesdrivers.com/php/constructeurs/telechargement.php?v_code=84591&amp;v_langue=en">TousLesDrivers — Nikon Z9 5.31</a> · <code>Z_9_0531.bin</code>（约 97.1 MB） · SHA-256 <code>9c36cd41e190175b6345b0d03501ede6cfeaa892b99b3536fbf24d383391e868</code></li><li><strong>5.32</strong>：<a href="https://www.touslesdrivers.com/php/constructeurs/telechargement.php?v_code=85345&amp;v_langue=en">TousLesDrivers — Nikon Z9 5.32</a> · <code>Z_9_0532.bin</code>（约 97.1 MB） · SHA-256 <code>2f13e75d38cd5b65da5b1f21a7828bc8a65ab17dc4c1b435b040ee62d2ed1d81</code></li></ul>
+<p>第三方链接仅供参考，本项目与 TousLesDrivers 无隶属或合作关系，不对链接有效性或下载安全负责；建议优先从 Nikon 官方渠道获取，下载后核对 SHA-256。<code>build.py</code> 和 Windows 工具也会校验，不匹配会拒绝。不要使用生成的 patch 作为输入。</p>
+<h2>构建</h2>
+<p>环境：Ubuntu 24.04 WSL2、aarch64 GCC 13.3 / binutils 2.42、Python 3.10+、numpy。</p>
+<pre><code>python3 -m venv .venv &amp;&amp; . .venv/bin/activate
+pip install -r requirements.txt
+
+# 5.31
+python3 -B tools/build.py --from-source --version 5.31 \
+  --stock /path/Z_9_0531.bin --output /path/new-build-531
+
+# 5.32
+python3 -B tools/build.py --from-source --version 5.32 \
+  --stock /path/Z_9_0532.bin --output /path/new-build-532</code></pre>
+<p><code>--output</code> 必须是不存在的新目录；输出包含 <code>Z_9_053X_patch.bin</code> 与 <code>build-report.json</code>。Debug 构建可加 <code>--debug-menu</code>（在照相机声音-类型菜单内）。</p>
+<h2>输出校验值</h2>
+<table><thead><tr><th>目标</th><th>package SHA-256</th><th>大小</th></tr></thead><tbody><tr><td>5.31</td><td><code>fd57b5a520a418fe41f6d3aa21dca38aa2177667844d76eeac035fac70b25aa1</code></td><td>101,903,907</td></tr><tr><td>5.32</td><td><code>d33a6a3e5f0b4392f7087bdb4bb1255ec77c03c96032d97fc98b0ace9643360d</code></td><td>101,903,907</td></tr><tr><td>5.31 debug</td><td><code>a5c148cfb4cebc61c6657c90bfbd04bb33b68dfeb331efd0827e1e6a5e82d047</code></td><td>101,913,651</td></tr><tr><td>5.32 debug</td><td><code>576422b0fadb9caac9cdbee94728b4183e52f110c314b63bcb3dc97084a88a35</code></td><td>101,913,651</td></tr></tbody></table>
+<h2>风险与免责声明</h2>
+<ol><li>本项目仅用于个人学习、研究和技术交流，不是 Nikon 官方发布，与 Nikon 及其关联公司无关。</li><li>本项目提供的是实验性固件修改工具和补丁，不提供刷机、安装或兼容性服务，不保证可刷入、可启动、可稳定拍摄或适用于任何用途。</li><li>刷新或写入修改后的固件存在风险，可能导致相机变砖、无法开机、功能异常、数据或文件丢失、存储卡或相机损坏、保修失效、漏拍及其他损失。</li><li>使用本项目即表示你已理解并自愿承担全部风险。请先备份数据，遵守当地法律和 Nikon 条款，不要在不可替代或无权测试的设备上使用。</li><li>原厂 BIN 需自行从 Nikon 官方或可信来源获取并核对 SHA-256；本项目不提供原厂 BIN，也不对第三方下载页面负责。</li><li>如不同意以上声明，请立即退出。</li></ol>
+<h2>来源与致谢</h2>
+<ul><li>基础项目：<a href="https://github.com/s3lemming/z9-mark3-raw">s3lemming/z9-mark3-raw</a></li><li>部分特性/代码：<a href="https://github.com/XinmiaoZhao/NikonFirmwarePatch">XinmiaoZhao/NikonFirmwarePatch</a>（GPL-3.0-only）</li><li>移植参考：<a href="https://github.com/novaglow577-arch/nikon-z9-0532">novaglow577-arch/nikon-z9-0532</a></li><li>测试工具：<a href="https://github.com/WonderLantern/z9-qemu">WonderLantern/z9-qemu</a></li></ul>
+<p>感谢上述作者及贡献者；本项目与上述项目无隶属或背书关系。</p>
+<h2>版权与许可</h2>
+<p>本项目是 s3lemming/z9-mark3-raw 的修改版，并包含对 XinmiaoZhao/NikonFirmwarePatch 部分代码的移植和修改。</p>
+<ul><li>基础项目版权：Copyright (C) 2026 s3lemming and contributors（GPL-3.0-or-later）</li><li>部分代码来源：Copyright (C) 2026 Xinmiao Zhao and contributors（GPL-3.0-only）</li><li>本项目修改：Copyright (C) 2026 LittleStrong67 and contributors，2026-12-27</li><li>合并发布许可证：<strong>GPL-3.0-only</strong>；完整条款见 <a href="LICENSE">LICENSE</a> 与 <a href="NOTICE">NOTICE</a>。分发时请保留版权声明、修改说明并提供对应源码。</li></ul>
+<h2>最后补充</h2>
+<p>本项目的文档、功能说明与结论来自个人测试与观察，<strong>测试并不完整，结论不一定正确，仅供参考</strong>。不同相机、固件版本、存储卡、设置和环境可能产生不同结果；请以自身实测为准，并自行评估风险。</p></main></body></html>

@@ -1,0 +1,42 @@
+Z9 HSFC Firmware Patch
+Copyright (C) 2026 s3lemming and contributors
+SPDX-License-Identifier: GPL-3.0-or-later
+
+This repository contains newly authored source, recipes, tests and documentation
+for an experimental Z9 5.31/5.32 firmware patch. Original Nikon firmware
+modules, extracted vendor resource files, separate key/signature files, installation
+BINs, decompiled vendor implementation and private packaging material are NOT
+included. The builder recovers an equivalent XOR factorization from the user-supplied
+stock BIN and uses a built-in Z9-specific eight-byte digest suffix (analogous to
+the upstream Z8 AUTH_APPEND); no external key.json/sig.json input is required.
+
+The experimental release keeps only the active build, tests and current
+documentation. The active build reuses stock camera routines and authored
+patch glue only. Upstream research references are cited in documentation; no
+vendor decompiled implementation is shipped.
+
+Project lineage and credits
+----------------------------
+- This project inherits s3lemming's z9-mark3-raw project, mainly adds C60/C120
+  features and adjusts/trims some functionality
+  (https://github.com/s3lemming/z9-mark3-raw); thanks to the author and
+  contributors.
+- Some features are ported/referenced from XinmiaoZhao's
+  NikonFirmwarePatch (https://github.com/XinmiaoZhao/NikonFirmwarePatch).
+- Porting reference: novaglow577-arch's nikon-z9-0532
+  (https://github.com/novaglow577-arch/nikon-z9-0532); thanks to the author
+  and contributors.
+- Testing used WonderLantern's z9-qemu Z9 QEMU research model
+  (https://github.com/WonderLantern/z9-qemu).
+
+These referenced projects are not part of this repository and are not included
+in this release. This project is independent and has no affiliation,
+sponsorship or endorsement relationship with those projects or with Nikon.
+
+This project is independent of Nikon. It does not grant rights to Nikon
+firmware, fonts, trademarks, or third-party content, and is not a legal
+clearance for firmware modification, reverse engineering or container
+reconstruction. Applicable licenses and local law require separate assessment.
+
+GPL-3.0-or-later applies to newly authored source and documentation in this
+repository. See LICENSE.

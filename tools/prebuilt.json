@@ -1,0 +1,23 @@
+{
+  "schema": "z9-prebuilt-v1",
+  "versions": {
+    "5.31": {
+      "file": "prebuilt/z9-531.prebuilt-delta",
+      "patch_SHA256": "23e717e77dda64c082256ffffbdf312720afe8a555de18477c6c57f6358ea8f1",
+      "original_module_SHA256": "4bd4b15fdf1dbd772f889f9917fe835c192169c6cd5101db16a56a0bd138cca5",
+      "MAIN_SHA256": "fbcb74a090f119ec0f41c3a904977bddfb8b1d1209c86923d92604f591c43d2c",
+      "package_SHA256": "fd57b5a520a418fe41f6d3aa21dca38aa2177667844d76eeac035fac70b25aa1",
+      "prefix_SHA256": "99da0c421f2e7ffa3c856ddb038c4b801acba6d7375365471173d2ef05fc6f75",
+      "prefix_bytes": 81880925
+    },
+    "5.32": {
+      "file": "prebuilt/z9-532.prebuilt-delta",
+      "patch_SHA256": "08b98796394458e7f145113a2ee0069ce8f03c7a7cc6995d99f4c0d10c227d93",
+      "original_module_SHA256": "979fc8c5a46b3be8a998d5defb8be916d766ef85428744ba0bc47a1cb0ba9a66",
+      "MAIN_SHA256": "9114b6dfe764405db89b68e1c610213faa860b06246c45809d8c058e0e1226a7",
+      "package_SHA256": "d33a6a3e5f0b4392f7087bdb4bb1255ec77c03c96032d97fc98b0ace9643360d",
+      "prefix_SHA256": "b721f332bfbfe6dc9db41294ee96028a2bd698ce5f61b577bf76ae534537b1a0",
+      "prefix_bytes": 81880925
+    }
+  }
+}
