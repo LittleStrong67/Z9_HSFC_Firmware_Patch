@@ -2,6 +2,11 @@
 
 **版本 0.7.1** · **目标固件：Nikon Z9 5.31 / 5.32** · **2026-12-27**
 
+> **Windows 用户下载：[Windows Portable v0.7.1](https://github.com/LittleStrong67/Z9_HSFC_Firmware_Patch/releases/download/v0.7.1/Z9_HSFC_Firmware_Patch_v0.7.1_Windows_Portable.zip)**
+>
+> 解压后双击 `启动打包工具.bat`，按提示选择 5.31 / 5.32 和自己的原厂 BIN。
+>
+> 其他文件与说明：[Releases v0.7.1](https://github.com/LittleStrong67/Z9_HSFC_Firmware_Patch/releases/tag/v0.7.1)
 > 可读版本（无需 Markdown 编辑器）：[README.html](README.html)
 
 实验性 Z9 固件补丁，基于 s3lemming 的 z9-mark3-raw 修改。本补丁继承了 C15/C30 与 f2-recall，并调整、裁剪了部分功能。部分代码来自 XinmiaoZhao 的 NikonFirmwarePatch（GPL-3.0-only）；参考 novaglow577-arch 的 nikon-z9-0532；测试使用 WonderLantern 的 z9-qemu。
