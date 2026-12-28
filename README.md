@@ -40,7 +40,7 @@
 - **预拍摄 NEF 暂不支持在相机内“润饰 › NEF (RAW) 处理”中单张处理**；与 Z8 预拍 NEF 为同一已知限制，见[上游 #27](https://github.com/XinmiaoZhao/NikonFirmwarePatch/issues/27)。旧版预拍文件请在电脑上处理。
 - **`tools/prebuilt/` 内是构建用预编译增量资源，不是相机固件，不能刷入相机。**
 - **C120 该档输出固定为 S（4128×2752），L/M 置灰**；切回普通 NEF 时仍使用先前选定的尺寸。
-- - **C120 NEF（HE/HE★）在部分 Adobe 软件中可能无法打开**：Lightroom、Camera Raw、DNG Converter 可能无法读取；请先用样片确认。重要拍摄使用 RAW+JPEG(双卡)。
+- **C120 NEF（HE/HE★）在部分 Adobe 软件中可能无法打开**：Lightroom、Camera Raw、DNG Converter 可能无法读取；请先用样片确认。重要拍摄使用 RAW+JPEG(双卡)。
 - **预拍摄可拍张数显示可能不准确**，不应作为准确依据。
 - 长时间高强度拍摄可能发热、掉帧、写入变慢或写卡失败，请注意温度、卡速与剩余空间。
 - **通过 fn 按钮可让 HSFC 与其他释放模式快速切换；该用法未经充分测试，机内如何处理未知，可能引起图像错误，请谨慎操作。**
