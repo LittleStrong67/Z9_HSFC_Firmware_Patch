@@ -37,7 +37,7 @@
 - **HSFC 拍摄或存储完成前，不要修改拍摄设置。** 快门释放结束不代表保存完成；请等待写入/存储指示结束后，再切换品质、格式、画幅、拍照/视频、释放模式或 HSFC 模式。
 - **双卡备份**：双卡性能尚未完整验证。
 - **C60/C120 仍属实验性功能，尚未完整验证**，请自行测试拍摄、双卡、预拍摄和连拍表现。
-- **预拍摄 NEF 暂不支持在相机内“润饰 › NEF (RAW) 处理”中单张处理**；与 Z8 预拍 NEF 为同一已知限制，见[上游 #27](https://github.com/XinmiaoZhao/NikonFirmwarePatch/issues/27)。旧版预拍文件请在电脑上处理。
+- **预拍摄 NEF 暂不支持在相机内“润饰 › NEF (RAW) 处理”中单张处理**；与 Z8 预拍 NEF 为同一已知限制，见[上游 #27](https://github.com/XinmiaoZhao/NikonFirmwarePatch/issues/27)。
 - **`tools/prebuilt/` 内是构建用预编译增量资源，不是相机固件，不能刷入相机。**
 - **C120 该档输出固定为 S（4128×2752），L/M 置灰**；切回普通 NEF 时仍使用先前选定的尺寸。
 - **C120 NEF（HE/HE★）在部分 Adobe 软件中可能无法打开**：Lightroom、Camera Raw、DNG Converter 可能无法读取；请先用样片确认。已确认可用：**Nikon NX Studio 1.11.0（尼康工坊）**可正常打开并导出 4128×2752 TIFF，**DxO PhotoLab 8** 可正常打开。重要拍摄建议使用 RAW+JPEG。
